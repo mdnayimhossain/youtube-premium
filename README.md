@@ -1,6 +1,6 @@
-# YouTube Premium & MicroG RE (Mod by MD. Nayim Hossain)
+# YouTube Premium & Micro-G  (Mod by MD. Nayim Hossain)
 
-Modified builds of **YouTube Premium** (`v21.35.448`) and **MicroG RE** maintained by **MD. Nayim Hossain**.
+Modified builds of **YouTube Premium** (`v21.35.448`) and **Micro-G** maintained by **MD. Nayim Hossain**.
 
 ## Features
 - App name set to **YouTube Premium**
