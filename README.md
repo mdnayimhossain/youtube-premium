@@ -10,5 +10,5 @@ Modified builds of **YouTube Premium** (`v21.35.448`) and **Micro-G** maintained
 
 ## Downloads
 Check the [Releases](https://github.com/mdnayimhossain/youtube-premium/releases/latest) page to download:
-- `YouTube_Premium-v21.35.448-NayimMod.apk`
+- `YouTube_Premium.apk`
 - `Micro-G.apk`
